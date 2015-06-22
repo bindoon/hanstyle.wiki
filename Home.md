@@ -24,3 +24,9 @@ method: POST
 | nickname      |昵称          |  |
 | password      |密码          |  |
 
+url: /getindex
+method: get
+返回：
+first:第一个楼层
+second：第二个楼层
+third：第三个楼层
