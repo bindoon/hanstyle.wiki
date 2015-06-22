@@ -30,3 +30,6 @@ method: get
 first:第一个楼层
 second：第二个楼层
 third：第三个楼层
+
+
+###配置后台url：  http://121.41.83.170:3000/insertIndex
