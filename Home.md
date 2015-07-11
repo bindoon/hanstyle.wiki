@@ -3,13 +3,43 @@ Welcome to the hanstyle wiki!
 ## 接口文档
 [登录接口文档](https://github.com/bindoon/hanstyle/wiki/login)
 
-http://121.41.83.170:3000/
-url: /getindex
-method: get
-返回：
-first:第一个楼层
-second：第二个楼层
-third：第三个楼层
 
-###首页接口：http://121.41.83.170:3000/getindex
-###配置后台url：  http://121.41.83.170:3000/insertIndex
+## 数据接口
+HOST: http://121.41.83.170:3000/
+
+###接口信息
+#### **getindex**
+
+url | method|描述
+----|----|----
+http://121.41.83.170:3000/getindex | get|首页接口
+
+返回：
+
+参数 | 描述
+----|----
+无|无
+
+#### **getcategory**
+
+url | method|描述
+----|----|----
+http://121.41.83.170:3000/getcategory | get|主题集合
+
+返回：
+
+参数 | 描述
+----|----
+type|主题分类id
+
+#### **getexpert**
+
+url | method|描述
+----|----|----
+http://121.41.83.170:3000/getexpert | get|专家信息
+
+返回：
+
+参数 | 描述
+----|----
+id|专家id
