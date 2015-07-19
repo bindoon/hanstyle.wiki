@@ -30,7 +30,9 @@ http://121.41.83.170:3000/getcategory | get|主题集合
 
 参数 | 描述
 ----|----
-type|主题分类id
+cateid|主题分类id
+
+[http://121.41.83.170:3000/getcategory?cateid=1](http://121.41.83.170:3000/getcategory?cateid=1)
 
 #### **getexpert**
 
@@ -42,4 +44,6 @@ http://121.41.83.170:3000/getexpert | get|专家信息
 
 参数 | 描述
 ----|----
-id|专家id
+expertid|专家id
+
+[http://121.41.83.170:3000/getexpert?expertid=1](http://121.41.83.170:3000/getexpert?expertid=1)
