@@ -32,7 +32,7 @@ http://121.41.83.170:3000/getcategory | get|主题集合
 ----|----
 cateid|主题分类id
 
-[http://121.41.83.170:3000/getcategory?cateid=1](http://121.41.83.170:3000/getcategory?cateid=1)
+例：[http://121.41.83.170:3000/getcategory?cateid=1](http://121.41.83.170:3000/getcategory?cateid=1)
 
 #### **getexpert**
 
@@ -46,4 +46,4 @@ http://121.41.83.170:3000/getexpert | get|专家信息
 ----|----
 expertid|专家id
 
-[http://121.41.83.170:3000/getexpert?expertid=1](http://121.41.83.170:3000/getexpert?expertid=1)
+例：[http://121.41.83.170:3000/getexpert?expertid=1](http://121.41.83.170:3000/getexpert?expertid=1)
