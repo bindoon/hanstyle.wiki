@@ -32,7 +32,7 @@ http://121.41.83.170:3000/getcategory | get|主题集合
 ----|----
 cateid|主题分类id
 
-例：[http://121.41.83.170:3000/getcategory?cateid=1](http://121.41.83.170:3000/getcategory?cateid=1)
+例：[http://121.41.83.170:3000/getcategory?cateid=3](http://121.41.83.170:3000/getcategory?cateid=3)
 
 #### **getexpert**
 
