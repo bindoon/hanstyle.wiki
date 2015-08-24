@@ -47,3 +47,16 @@ http://121.41.83.170:3000/getexpert | get|专家信息
 expertid|专家id
 
 例：[http://121.41.83.170:3000/getexpert?expertid=1](http://121.41.83.170:3000/getexpert?expertid=1)
+
+
+#### ** h5文章页 **
+url | method|描述
+----|----|----
+http://121.41.83.170:3000/article/{articleid} | get| 获取文章
+
+
+参数 | 描述
+----|----
+articleid|文章id
+
+例：[http://121.41.83.170:3000/article/30]121.41.83.170:3000/article/30)
