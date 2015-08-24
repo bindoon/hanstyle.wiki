@@ -46,7 +46,7 @@ http://121.41.83.170:3000/getexpert | get|专家信息
 ----|----
 expertid|专家id
 
-例：[http://121.41.83.170:3000/getexpert?expertid=1](http://121.41.83.170:3000/getexpert?expertid=1)
+例：[http://121.41.83.170:3000/getexpert?expertid=301](http://121.41.83.170:3000/getexpert?expertid=301)
 
 
 #### ** h5文章页 **
