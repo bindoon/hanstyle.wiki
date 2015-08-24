@@ -59,4 +59,4 @@ http://121.41.83.170:3000/article/{articleid} | get| 获取文章
 ----|----
 articleid|文章id
 
-例：[http://121.41.83.170:3000/article/30]121.41.83.170:3000/article/30)
+例：[http://121.41.83.170:3000/article/30](http://121.41.83.170:3000/article/30)
